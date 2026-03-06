@@ -1,0 +1,19 @@
+# Setup Instructions
+
+## Step 1: Install Docker
+Install Docker to run containers.
+
+## Step 2: Install Kubernetes
+Set up a Kubernetes cluster using Minikube or kubeadm.
+
+## Step 3: Install Prometheus
+Deploy Prometheus in the Kubernetes cluster to collect system metrics.
+
+## Step 4: Install Grafana
+Install Grafana and connect it with Prometheus as a data source.
+
+## Step 5: Deploy Application
+Deploy the monitoring configurations using Kubernetes YAML files.
+
+## Step 6: View Dashboard
+Access Grafana dashboard to monitor system performance and alerts.

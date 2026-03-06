@@ -1,0 +1,6 @@
+Kubernetes
+Docker
+Prometheus
+Grafana
+kubectl
+Node Exporter
